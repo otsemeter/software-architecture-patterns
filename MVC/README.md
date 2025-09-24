@@ -1,9 +1,19 @@
 # Model View Controller
 
 ### Model
-> The central component of the pattern. Manages data, logic, and rules for an application.
+ The central component of the pattern. Manages data, logic, and rules for an application.
 A model type typically represents a table in the application's database.
 The model is essential for keeping data organized, and ensures that tthe application's data behaves according to the defined rules.
+
+> For an example I will use a student with the following data structure:
+``` 
+Student = 
+{
+    "name":"John",
+    "RoleNumber":"1"
+}
+```
+> Corresponding [Model Class](./model.java)
 
 ### View
 > Displays the data from the <mark>Model</mark> to the user and sends user inputs to the <mark>Controller</mark>. Passive, does not directly interact with the <mark>Model</mark>.
